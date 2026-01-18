@@ -1,0 +1,11 @@
+2026-01-06 09:37:11 - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=8h49m31s791ms549µs800ns).
+2026-01-06 10:28:14 - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m57s788ms558µs700ns).
+2026-01-06 11:46:45 - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=45m59s718ms697µs800ns).
+2026-01-06 12:06:23 - o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-01-06 12:06:23 - o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-06 12:06:23 - o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+2026-01-06 12:06:25 - o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-06 12:06:25 - o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+2026-01-06 12:06:25 - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06 12:06:25 - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-06 12:06:26 - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

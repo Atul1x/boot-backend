@@ -1,0 +1,90 @@
+2026-01-05 00:10:22 - c.example.crudEmp.CrudEmpApplication - Starting CrudEmpApplication using Java 17.0.5 with PID 30652 (C:\Users\Atul\Desktop\10-Dec-MERN-Sunbeam\crudEmp\crudEmp\target\classes started by Atul in C:\Users\Atul\Desktop\10-Dec-MERN-Sunbeam\crudEmp\crudEmp)
+2026-01-05 00:10:22 - c.example.crudEmp.CrudEmpApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-05 00:10:22 - o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-01-05 00:10:22 - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-05 00:10:22 - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 52 ms. Found 1 JPA repository interface.
+2026-01-05 00:10:23 - o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-01-05 00:10:23 - o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-01-05 00:10:23 - o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-05 00:10:23 - o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-05 00:10:23 - o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1136 ms
+2026-01-05 00:10:23 - org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-05 00:10:23 - org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-05 00:10:24 - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-05 00:10:24 - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-05 00:10:24 - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@575d48db
+2026-01-05 00:10:24 - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-05 00:10:24 - o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/empSpring]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.21
+	Default catalog/schema: empSpring/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-05 00:10:25 - org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-05 00:10:25 - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-05 00:10:25 - o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-05 00:10:26 - o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-05 00:10:26 - o.s.w.s.m.m.a.RequestMappingHandlerMapping - 
+	c.e.c.C.LoginController:
+	{GET [/home]}: homeCall()
+	{POST [/login]}: userLogin(EmpLoginModel)
+2026-01-05 00:10:26 - o.s.w.s.m.m.a.RequestMappingHandlerMapping - 
+	c.e.c.C.RegisterContoller:
+	
+2026-01-05 00:10:26 - o.s.w.s.m.m.a.RequestMappingHandlerMapping - 
+	o.s.b.w.a.e.BasicErrorController:
+	{ [/error]}: error(HttpServletRequest)
+	{ [/error], produces [text/html]}: errorHtml(HttpServletRequest,HttpServletResponse)
+2026-01-05 00:10:26 - o.s.w.s.m.m.a.RequestMappingHandlerMapping - 4 mappings in 'requestMappingHandlerMapping'
+2026-01-05 00:10:26 - o.s.w.s.h.BeanNameUrlHandlerMapping - Detected 0 mappings in 'beanNameHandlerMapping'
+2026-01-05 00:10:26 - o.s.w.s.f.s.RouterFunctionMapping - 0 RouterFunction(s) in 'routerFunctionMapping'
+2026-01-05 00:10:26 - o.s.w.s.h.SimpleUrlHandlerMapping - Mapped [/webjars/**] onto ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/]]
+2026-01-05 00:10:26 - o.s.w.s.h.SimpleUrlHandlerMapping - Mapped [/**] onto ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-01-05 00:10:26 - o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-01-05 00:10:26 - o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-01-05 00:10:26 - o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-01-05 00:10:26 - o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-01-05 00:10:26 - o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-01-05 00:10:26 - c.example.crudEmp.CrudEmpApplication - Started CrudEmpApplication in 4.553 seconds (process running for 5.253)
+2026-01-05 00:10:35 - o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-05 00:10:35 - o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-05 00:10:35 - o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.multipart.support.StandardServletMultipartResolver@650d5a3d
+2026-01-05 00:10:35 - o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.i18n.AcceptHeaderLocaleResolver@14c7ab73
+2026-01-05 00:10:35 - o.s.web.servlet.DispatcherServlet - Detected DefaultRequestToViewNameTranslator
+2026-01-05 00:10:35 - o.s.web.servlet.DispatcherServlet - Detected SessionFlashMapManager
+2026-01-05 00:10:35 - o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-01-05 00:10:35 - o.s.web.servlet.DispatcherServlet - Completed initialization in 5 ms
+2026-01-05 00:10:35 - o.s.web.servlet.DispatcherServlet - POST "/login", parameters={}, headers={masked} in DispatcherServlet 'dispatcherServlet'
+2026-01-05 00:10:35 - o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.crudEmp.Controller.LoginController#userLogin(EmpLoginModel)
+2026-01-05 00:10:35 - o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [EmpModel [empId=1, password=John]]
+2026-01-05 00:10:35 - o.s.web.method.HandlerMethod - Arguments: [EmpModel [empId=1, password=John]]
+2026-01-05 00:10:35 - org.hibernate.SQL - 
+    SELECT
+        * 
+    FROM
+        EMPLOYEE_RECORDS e 
+    WHERE
+        e.empId = ? 
+        AND e.password = ?
+2026-01-05 00:10:35 - c.e.c.Controller.LoginController - userLogin method called from controller
+2026-01-05 00:10:35 - c.e.c.Controller.LoginController - userLogin method called from controller with Login successful
+2026-01-05 00:10:35 - o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
+2026-01-05 00:10:35 - o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing ["Login successful"]
+2026-01-05 00:10:35 - o.s.w.s.m.m.a.RequestMappingHandlerAdapter - Applying default cacheSeconds=-1
+2026-01-05 00:10:35 - o.s.web.servlet.DispatcherServlet - No view rendering, null ModelAndView returned.
+2026-01-05 00:10:35 - o.s.web.servlet.DispatcherServlet - Completed 200 OK, headers={masked}
+2026-01-05 12:30:42 - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11h59m22s523ms52µs400ns).
+2026-01-05 13:09:21 - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m37s922ms714µs500ns).
+2026-01-05 13:12:02 - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m41s200ms55µs300ns).
+2026-01-05 13:28:45 - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m42s337ms629µs601ns).
+2026-01-05 17:15:22 - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h46m37s899ms959µs700ns).
+2026-01-05 17:19:50 - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m54s41ms83µs700ns).
+2026-01-05 18:15:58 - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=56m8s287ms690µs799ns).
+2026-01-05 19:51:15 - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h23m21s412ms408µs300ns).
+2026-01-05 23:51:13 - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m53s64ms383µs701ns).
